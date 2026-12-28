@@ -14,6 +14,7 @@ Small, focused tools that keep development clean, repeatable and out of your way
 | Project | What it is |
 | ------- | ---------- |
 | [ampul](https://github.com/Ampoule-Kit/ampul) | Portable, containerized developer environments, one command away |
+| [nelix](https://github.com/Ampoule-Kit/nelix) | A text editor for the terminal that works straight after install |
 
 More to come.
 
